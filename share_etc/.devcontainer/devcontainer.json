@@ -1,0 +1,7 @@
+{
+    "initializeCommand": "${localWorkspaceFolder}/.devcontainer/init.sh",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "workspace",
+    "workspaceFolder": "/work",
+    "shutdownAction": "stopCompose"
+}
