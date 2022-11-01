@@ -1,0 +1,9 @@
+version: "3"
+
+services:
+  workspace:
+    build:
+      context: workspace
+    command: sleep infinity
+    volumes:
+      - ${PWD}:${PWD}

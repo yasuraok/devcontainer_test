@@ -1,0 +1,8 @@
+{
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "workspace",
+    "shutdownAction": "stopCompose",
+    "workspaceFolder": "${localWorkspaceFolder}",
+
+    "remoteUser": "vscode"
+}
